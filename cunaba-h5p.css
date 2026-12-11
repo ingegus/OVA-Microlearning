@@ -1,0 +1,162 @@
+:root {
+    --cunaba-primary: #c98a1b;
+    --cunaba-primary-hover: #a97012;
+    --cunaba-dark: #1a1a1a;
+    --cunaba-secondary: #556b2f;
+    --cunaba-secondary-hover: #3e5022;
+    --cunaba-light: #fafafa;
+    --cunaba-secondary-bg-buttons: rgb(85 107 47 / 10%);
+}
+
+.h5p-interactive-book-cover-readbutton button {
+    background-color: var(--cunaba-primary);
+}
+
+.h5p-interactive-book-cover-readbutton button:hover {
+    background-color: var(--cunaba-primary-hover);
+}
+
+.h5p-interactive-book-cover-bar {
+    display: none;
+}
+
+.h5p-interactive-book-cover-title {
+    line-height: normal;
+}
+
+.h5p-interactive-book-navigation-maintitle {
+    background-color: var(--cunaba-primary);
+}
+
+.h5p-interactive-book-status-progressbar-front {
+    background-color: var(--cunaba-secondary);
+}
+
+.h5p-interactive-book-status-progressbar-back {
+    background-color: rgba(85, 107, 47, 0.2);
+}
+
+.h5p-interactive-book-status-progress-number,
+.h5p-interactive-book-status-progress-number {
+    color: var(--cunaba-primary);
+}
+
+.h5p-interactive-book-status-progress-divider {
+    color: var(--cunaba-secondary);
+}
+
+.h5p-interactive-book-status-arrow .navigation-button {
+    color: var(--cunaba-primary);
+}
+
+.h5p-interactive-book-status-fullscreen.h5p-interactive-book-enter-fullscreen::before,
+.h5p-interactive-book-status-fullscreen.h5p-interactive-book-exit-fullscreen::before {
+    color: var(--cunaba-primary);
+}
+
+.h5p-interactive-book-status-button:hover {
+    background-color: rgb(85 107 47 / 10%);
+}
+
+.h5p-interactive-book-status-menu.h5p-interactive-book-status-menu-active,
+.h5p-interactive-book-status-menu.h5p-interactive-book-status-menu-active:active {
+    background-color: var(--cunaba-primary);
+}
+
+.h5p-interactive-book-status-menu.h5p-interactive-book-status-menu-active:hover {
+    background-color: var(--cunaba-primary-hover);
+}
+
+.h5p-interactive-book-status-menu .icon-menu {
+    color: var(--cunaba-primary);
+}
+
+.h5p-interactive-book-navigation-chapter-button .h5p-interactive-book-navigation-chapter-title-text {
+    color: var(--cunaba-secondary);
+}
+
+.h5p-interactive-book-navigation-chapter-button {
+    color: var(--cunaba-secondary-hover);
+}
+
+.h5p-course-presentation .h5p-element-button {
+    background-color: var(--cunaba-secondary);
+    border: 0 solid var(--cunaba-secondary-hover);
+}
+
+.h5p-course-presentation .h5p-element-button:hover {
+    background-color: var(--cunaba-secondary-hover);
+}
+
+.h5p-course-presentation .h5p-progressbar .h5p-progressbar-part-show {
+    background: var(--cunaba-secondary);
+    background-image: -webkit-linear-gradient(top, var(--cunaba-secondary), var(--cunaba-secondary-hover));
+    background-image: -moz-linear-gradient(top, var(--cunaba-secondary), var(--cunaba-secondary-hover));
+    background-image: linear-gradient(180deg, var(--cunaba-secondary), var(--cunaba-secondary-hover));
+}
+
+.h5p-joubelui-button,
+.h5peditor .h5p-joubelui-button,
+.h5peditor .ui-dialog .h5p-joubelui-button {
+    background-color: var(--cunaba-primary);
+}
+
+.h5p-joubelui-button:focus,
+.h5p-joubelui-button:hover,
+.h5p-joubelui-button:active {
+    background-color: var(--cunaba-primary-hover);
+}
+
+.h5p-joubelui-button:active {
+    box-shadow: unset;
+}
+
+.h5p-simple-multiple-choice-question {
+    background: var(--cunaba-secondary);
+}
+
+.h5p-questionnaire-progress-bar-widget-current {
+    color: var(--cunaba-primary);
+}
+
+.h5p-questionnaire-progress-bar-current {
+    background-color: var(--cunaba-primary-hover);
+}
+
+.h5p-questionnaire-footer {
+    background-color: var(--cunaba-light);
+    border: unset;
+}
+
+.h5p-questionnaire-button,
+.h5peditor .h5p-questionnaire-button {
+    background-color: var(--cunaba-primary);
+    border: 1px solid var(--cunaba-light);
+}
+
+.h5p-questionnaire-button:hover {
+    background-color: var(--cunaba-primary-hover);
+}
+
+.h5p-questionnaire-submit-screen {
+    background-color: var(--cunaba-secondary);
+}
+
+.h5p-questionnaire-button.submit {
+    background-color: var(--cunaba-primary);
+    border-color: var(--cunaba-primary-hover);
+}
+
+.h5p-questionnaire-button.submit:hover,
+.h5p-questionnaire-submit-screen .h5p-questionnaire-button.previous:hover {
+    background-color: var(--cunaba-primary-hover);
+}
+
+.h5p-questionnaire-submit-screen .h5p-questionnaire-button.previous:active,
+.h5p-questionnaire-button.submit:active {
+    background-color: var(--cunaba-primary);
+}
+
+.h5p-questionnaire-success {
+    background-color: var(--cunaba-secondary);
+}
