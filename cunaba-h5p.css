@@ -160,3 +160,16 @@
 .h5p-questionnaire-success {
     background-color: var(--cunaba-secondary);
 }
+
+@media only screen and (max-width: 768px) {
+    .h5p-interactive-book-cover-image {
+        width: 100% !important;
+        height: auto !important;
+        max-width: 100% !important;
+        max-height: none !important;
+    }
+
+    .h5p-interactive-book-status-chapter {
+        display: none;
+    }
+}
